@@ -1,0 +1,256 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+h1 {
+    background-color: rgb(13, 178, 13);
+    color: white;
+    
+     
+}
+
+.one {
+    color: green;
+    font-weight: bold;
+    font-size: xx-large;
+}
+
+.two {
+    color: green;
+    font-weight: bold;
+}
+
+.three {
+    color: rgb(247, 6, 6);
+    font-weight: bold;
+}
+
+h4 {
+    text-align: left;
+    margin: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#desc {
+    width: 45%;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+
+#amount {
+    width: 45%;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+#type {
+    width: 90%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn {
+    width: 80%;
+    border-radius: 5px;
+    background-color: green;
+    border: none;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    cursor: pointer;
+
+}
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.container {
+    width: 100%;
+    margin: auto;
+}
+
+.card {
+    padding: 10px;
+    margin: 10px;
+    color: white;
+    border-radius: 5px;
+}
+
+.income {
+    display: inline-block;
+    background: rgb(227, 242, 227);
+    padding: 50px;
+    width: 200px;
+    height: 50PX;
+    color: black;
+    border: none;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.expense {
+    display: inline-block;
+    background: rgba(235, 223, 223, 0.541);
+    padding: 50px;
+    width: 200px;
+    height: 50PX;
+    color: black;
+    border: none;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.balance {
+    color: black;
+    cursor: pointer;
+}
+
+input,
+select,
+button {
+    padding: 8px;
+    margin: 5px;
+    width: 90%;
+}
+
+ul {
+    width: 80%;
+    list-style: none;
+    padding: 0;
+    margin-left: 50px;
+    max-height: 250px;
+    overflow-y: auto;
+    margin: 10px auto;
+
+}
+
+li {
+    background-color: white;
+    margin: 10px 0;
+    padding: 12px 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    width: 200px;
+}
+
+button.delete {
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-style: solid;
+    border-width: 0.1px;
+    border-color: gray;
+    width: 6%;
+    height: 5%;
+    border-radius: 5px;
+    background-color: white;
+}
+
+small {
+    color: gray;
+    font-size: 12px;
+}
+
+li:hover {
+    transform: scale(1.03);
+    background: #e8f5e9;
+}
+
+#one {
+    color: green;
+    background-color: rgb(188, 237, 188);
+    height: 30px;
+    cursor: pointer;
+}
+
+#two {
+    border-style: solid;
+    border-width: 0.1px;
+    border-color: gray;
+    border-radius: 10px;
+    margin: 5px;
+    overflow: hidden;
+}
+
+#list {
+    padding: 0;
+}
+
+#list li {
+    list-style: none;
+    background: #f3f3f3;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+
+.item {
+    display: flex;
+    align-items: center;
+}
+
+
+.left {
+    flex: 1;
+    flex-direction: column;
+    display: flex;
+}
+
+.desc {
+    font-weight: bold;
+}
+
+.date {
+    font-size: 12px;
+    color: gray;
+}
+
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 12px;  
+}
+
+
+button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+    
+}
+
+.income:hover,
+.income:active{
+    transform: scale(1.05);
+}
+
+.expense:hover,
+.expense:active{
+    transform: scale(1.05);
+}
+
+
+

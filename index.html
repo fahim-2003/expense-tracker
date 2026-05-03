@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Expense Tracker</title>
+
+    <meta name="veiwport" content="width=device-width,initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">  
+</head>
+
+<body>
+    <div id="two">
+        
+        <h1>📩 Expense Tracker</h1>
+        <div class="container">
+
+            
+            <div class="card balance"> Current Balance<br><br>
+                <div class="one"> $<span id="balance">0</span></div>
+            </div>
+
+            <div class="card income"> Total Income<br><br>
+                <div class="two">$<span id="income">0</span></div>
+            </div>
+
+            <div class="card expense"> Total Expense<br><br>
+                <div class="three">$<span id="expense">0</span></div>
+            </div>
+
+            <hr>
+
+            <h4>Add Transaction</h4>
+
+            
+            <input type="text" id="desc" placeholder="Enter description (e.g., Salary)">
+            <input type="number" id="amount" placeholder="Enter +income / -expense">
+
+            
+
+            <button onclick="addTransaction()" class="btn">Add Transaction</button>
+
+            <hr>
+
+            
+            <h2>Transaction History</h2>
+            <ul id="list"></ul>
+
+            <div id="one">! All data is saved locally in your browser</div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
